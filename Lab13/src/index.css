@@ -1,0 +1,25 @@
+body {
+  background-color: #1a1a1b; 
+  color: white;
+  font-family: sans-serif;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+#root {
+  width: 80%;
+  max-width: 800px;
+}
+
+.header-block, .main-block, .footer-block {
+  background-color: #404040; 
+  padding: 30px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+h1 { color: #ffb84d; } 
+.footer-block { color: #00e5ff; text-decoration: none; } 
+a { color: #00e5ff; text-decoration: none; } 

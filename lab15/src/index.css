@@ -1,0 +1,30 @@
+body {
+  background-color: #b39ddb; /* Light purple background */
+  display: flex;
+  justify-content: center;
+  padding-top: 50px;
+}
+
+.converter-card {
+  background-color: #2d1b4d; /* Dark purple card */
+  padding: 30px;
+  border-radius: 15px;
+  color: #9575cd;
+  display: flex;
+  flex-direction: column;
+  width: 350px;
+}
+
+input {
+  background-color: #453366;
+  border: none;
+  border-radius: 5px;
+  padding: 10px;
+  color: white;
+  margin-bottom: 20px;
+}
+
+label {
+  font-size: 0.8rem;
+  margin-bottom: 5px;
+}
